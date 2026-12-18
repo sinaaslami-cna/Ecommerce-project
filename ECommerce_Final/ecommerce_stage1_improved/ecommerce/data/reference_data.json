@@ -1,0 +1,6 @@
+{
+  "as_of": "2026-12-01",
+  "source": "Sample (mock) data for this assignment - not live market rates",
+  "tax_rate": "0.18",
+  "rates": {"TRY": "42.50", "EUR": "0.86"}
+}
