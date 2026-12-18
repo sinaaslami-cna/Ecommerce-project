@@ -1,4 +1,4 @@
-# Assignment 4 — E-Commerce Order Management System
+# Assignment  — E-Commerce Order Management System
 
 A modular object-oriented platform that manages e-commerce data, optimises order processing and analyses sales. Python 3.10+. The core is pure Python; only the web interface needs Flask.
 
